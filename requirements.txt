@@ -1,0 +1,11 @@
+# TensorFlow, PyTorch, NumPy, Pandas, Pillow et Matplotlib sont déjà installés sur Colab / Kaggle.
+# En local : pip install -r requirements.txt
+tensorflow>=2.15
+numpy
+pandas
+pillow
+matplotlib
+kagglehub      # téléchargement de CelebA depuis Kaggle
+lpips          # métrique perceptuelle (PyTorch, utilisée seulement dans src/evaluate.py)
+torch
+gradio         # démo

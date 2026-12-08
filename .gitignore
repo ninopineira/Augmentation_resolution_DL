@@ -1,0 +1,7 @@
+data/
+checkpoints/
+results/*
+!results/figures_finales/
+__pycache__/
+.ipynb_checkpoints/
+*.npz

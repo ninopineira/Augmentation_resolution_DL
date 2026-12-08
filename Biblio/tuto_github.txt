@@ -1,0 +1,10 @@
+Tutoriels
+
+Tuto 1 : GAN step by step : https://towardsdatascience.com/a-basic-intro-to-gans-generative-adversarial-networks-c62acbcefff3/
+Tuto 2 : DCGAN avec TensorFlow : https://www.tensorflow.org/tutorials/generative/dcgan
+Tuto 3 (vidéo) : https://www.youtube.com/watch?v=JikwRMXJzk0
+
+Article avec code
+
+Contrastive Fine-grained Class Clustering via GANs (C3-GAN) – Kim & Ha, ICLR 2022 : https://arxiv.org/abs/2112.14971
+Code officiel C3-GAN : https://github.com/naver-ai/c3-gan
